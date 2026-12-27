@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:IB;src:url(Inter-Black.otf)}@font-face{font-family:IE;src:url(Inter-Bold.otf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;background:#000;overflow:hidden;position:relative;font-family:IB;color:#fff}
+canvas#c{position:absolute;inset:0;width:1080px;height:1920px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,transparent 45%,rgba(0,0,0,.62) 100%),linear-gradient(#0009,transparent 24%,transparent 78%,#000a)}
+#brand{position:absolute;top:150px;left:70px;font:44px IB;letter-spacing:.5px;text-shadow:0 2px 14px #000}#brand i{color:#ff8a2b;font-style:normal}
+.t{position:absolute;left:70px;right:70px;text-align:center;line-height:1.06;text-shadow:0 6px 30px #000c,0 2px 6px #000a;opacity:0}
+.s{font-family:IE;line-height:1.22}.p{background:#0a1220d0;border-radius:36px;padding:26px 20px;left:90px;right:90px}.o{color:#ff9a3d}.b{color:#7cc8ff}
+#fade{position:absolute;inset:0;background:#000;opacity:0}
+</style><canvas id=c width=1080 height=1920></canvas><div id=vig></div><div id=T></div><div id=brand><i>@</i>heat_uz</div><div id=fade></div>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type=module src=main.js></script>
